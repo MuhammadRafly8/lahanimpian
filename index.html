@@ -115,7 +115,7 @@
 
         .zone-nav {
             display: flex;
-            max-width: min(74vw, 1040px);
+            max-width: min(74vw, 1120px);
             gap: 6px;
             padding: 8px;
             overflow-x: auto;
@@ -667,11 +667,12 @@
             <nav class="zone-nav" aria-label="Navigasi zona peta">
                 <button type="button" onclick="selectZone(this, 100, 520, 680, 100, 0, 0)" class="zone-button is-active" aria-pressed="true">Overview 60ha</button>
                 <button type="button" onclick="selectZone(this, -270, 130, -80, -270, 0, -255)" class="zone-button" aria-pressed="false">1. Lahan &amp; Waduk</button>
-                <button type="button" onclick="selectZone(this, -260, 130, 480, -260, 0, 260)" class="zone-button" aria-pressed="false">2. Kantor, Mes &amp; PLTS</button>
+                <button type="button" onclick="selectZone(this, -260, 130, 480, -260, 0, 260)" class="zone-button" aria-pressed="false">2. Kantor, Mes &amp; PLTS 1</button>
                 <button type="button" onclick="selectZone(this, 120, 130, 480, 120, 0, 240)" class="zone-button" aria-pressed="false">3. Barn &amp; Gudang</button>
                 <button type="button" onclick="selectZone(this, 335, 130, -100, 335, 0, -260)" class="zone-button" aria-pressed="false">4. Kandang &amp; Maggot</button>
                 <button type="button" onclick="selectZone(this, 760, 140, -260, 600, 0, -260)" class="zone-button is-isolated" aria-pressed="false">5. Zona Limbah (Terisolasi)</button>
                 <button type="button" onclick="selectZone(this, 360, 110, 560, 360, 0, 365)" class="zone-button" aria-pressed="false">6. Bengkel Alsintan</button>
+                <button type="button" onclick="selectZone(this, 605, 140, 560, 605, 0, 300)" class="zone-button" aria-pressed="false">7. PLTS 2 (Ekspansi)</button>
                 <button type="button" onclick="selectZone(this, 0, 80, 730, 0, 0, 585)" class="zone-button" aria-pressed="false">Main Gate</button>
             </nav>
         </div>
@@ -698,34 +699,34 @@
 
             <div id="hamburger-menu-content" class="zone-details">
                 <section class="zone-section">
-                    <h3 class="zone-section-title text-emerald-400">A. Zona Bersih (Barat &amp; Selatan)</h3>
+                    <h3 class="zone-section-title text-emerald-400">A. Zona Bersih (Barat, Selatan &amp; Ekspansi PLTS)</h3>
                     <ul>
-                        <li>Kantor Pusat, IoT Tower & EV Charging</li>
-                        <li>Mes Pekerja & Kantin (Jauh dari kandang)</li>
-                        <li>PLTS & Power House BESS</li>
-                        <li>Lahan Tembakau & Water Reservoir Utama</li>
+                        <li>Kantor Pusat, IoT Tower &amp; EV Charging</li>
+                        <li>Mes Pekerja &amp; Kantin (Jauh dari kandang)</li>
+                        <li>PLTS 1 &amp; PLTS 2 (Ekspansi) + Power House BESS</li>
+                        <li>Lahan Tembakau &amp; Water Reservoir Utama</li>
                     </ul>
                 </section>
                 <section class="zone-section">
                     <h3 class="zone-section-title text-amber-400">B. Zona Produksi &amp; Pascapanen (Tengah)</h3>
                     <ul>
-                        <li>Gudang Pupuk, Alsintan & Stasiun BBM</li>
-                        <li>Bangsal Panen, Sortasi, Barn & Grading</li>
-                        <li>Bengkel & Perawatan Alsintan</li>
+                        <li>Gudang Pupuk, Alsintan &amp; Stasiun BBM</li>
+                        <li>Bangsal Panen, Sortasi, Barn &amp; Grading</li>
+                        <li>Bengkel &amp; Perawatan Alsintan</li>
                     </ul>
                 </section>
                 <section class="zone-section">
                     <h3 class="zone-section-title text-sky-400">C. Zona Biosekuriti Ternak (Timur Tengah)</h3>
                     <ul>
-                        <li>Lab Lapangan & Pos Karantina Steril</li>
-                        <li>Kandang Ayam Petelur & Unit Maggot BSF</li>
+                        <li>Lab Lapangan &amp; Pos Karantina Steril</li>
+                        <li>Kandang Ayam Petelur &amp; Unit Maggot BSF</li>
                     </ul>
                 </section>
                 <section class="zone-section">
                     <h3 class="zone-section-title text-rose-400">D. Zona Kotor / Limbah (Ujung Timur Laut)</h3>
                     <ul>
                         <li>Terisolasi sabuk pohon (Green Buffer)</li>
-                        <li>Kolam IPAL, Rumah Kompos & TPS Limbah B3</li>
+                        <li>Kolam IPAL, Rumah Kompos &amp; TPS Limbah B3</li>
                     </ul>
                 </section>
             </div>
@@ -807,7 +808,7 @@
                                 <li><div><h4>Pisahkan arus bersih dan arus kotor</h4><p>Rencanakan arah pergerakan pekerja, hasil panen, kotoran, air limbah, dan kendaraan. Jika suatu rute harus kembali dari zona kotor ke zona bersih, tetapkan prosedur pembersihan dan sanitasi sebelum digunakan kembali.</p></div></li>
                             </ol>
                             <div class="process-control"><strong>Yang dicatat:</strong> volume dan mutu air, jam operasi pompa, titik distribusi, serta jalur pergerakan utama. Denah menampilkan lokasi fasilitas, tetapi kapasitas pompa dan jaringan pipa belum dimodelkan.</div>
-                            <button type="button" class="process-map-link" onclick="focusZoneFromProcess(7)">Lihat lokasi Main Gate di peta <span aria-hidden="true">→</span></button>
+                            <button type="button" class="process-map-link" onclick="focusZoneFromProcess(8)">Lihat lokasi Main Gate di peta <span aria-hidden="true">→</span></button>
                         </div>
                     </article>
 
@@ -1337,11 +1338,11 @@
         createBuildingLabel('WADUK & POMPA AIR BERSIH', -80, 32, -260, 'rgba(12, 74, 110, 0.95)', '#38bdf8');
 
         // =========================================================================
-        // 2. ZONA BERSIH SELATAN-BARAT: PLTS, KANTOR PUSAT, IOT & HUNIAN PEKERJA
+        // 2. ZONA BERSIH SELATAN-BARAT: PLTS 1, KANTOR PUSAT, IOT & HUNIAN PEKERJA
         //    (Diperpanjang ke selatan hingga z: +570)
         // =========================================================================
         
-        // 2A. PLTS & Power House BESS (x: -380, z: 300)
+        // 2A. PLTS 1 & Power House BESS (x: -380, z: 300)
         const solarBase = new THREE.Mesh(
             new THREE.BoxGeometry(200, 0.8, 530),
             new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.95 })
@@ -1361,7 +1362,7 @@
         bessUnit.position.set(-315, 6.3, 82);
         bessUnit.castShadow = true;
         scene.add(bessUnit);
-        createBuildingLabel('POWER HOUSE & BESS PLTS', -380, 26, 82, 'rgba(30, 58, 138, 0.95)', '#60a5fa');
+        createBuildingLabel('POWER HOUSE & BESS PLTS 1', -380, 26, 82, 'rgba(30, 58, 138, 0.95)', '#60a5fa');
 
         const pvGeo = new THREE.BoxGeometry(20, 0.8, 12);
         pvGeo.rotateX(THREE.MathUtils.degToRad(15));
@@ -1384,7 +1385,7 @@
             }
         }
         solarPanelsMesh.instanceMatrix.needsUpdate = true;
-        createBuildingLabel('ARRAY PANEL SURYA (PLTS)', -380, 22, 340, 'rgba(23, 37, 84, 0.9)', '#93c5fd');
+        createBuildingLabel('ARRAY PANEL SURYA (PLTS 1)', -380, 22, 340, 'rgba(23, 37, 84, 0.9)', '#93c5fd');
 
         // 2B. Kantor Pusat, Command Center IoT, EV Charging, Kantin & Mes Pekerja
         const adminHousingBase = new THREE.Mesh(
@@ -1685,16 +1686,50 @@
         createBuildingLabel('TPS LIMBAH B3 & INSINERATOR', 605, 23, -115, 'rgba(153, 27, 27, 0.95)', '#fca5a5');
 
         // =========================================================================
-        // 6. BLOK CADANGAN EKSPANSI MASA DEPAN (Diperpanjang ke selatan hingga z: +570)
+        // 6. ZONA PLTS 2 (EKSPANSI DI BLOK CADANGAN TIMUR-SELATAN: x: 605, z: 300)
         // =========================================================================
-        const futureBlock = new THREE.Mesh(
-            new THREE.BoxGeometry(150, 0.4, 530),
-            new THREE.MeshStandardMaterial({ color: 0x4d7c0f, roughness: 0.95 })
+        const solarBase2 = new THREE.Mesh(
+            new THREE.BoxGeometry(150, 0.8, 530),
+            new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.95 })
         );
-        futureBlock.position.set(605, 0.2, 300);
-        futureBlock.receiveShadow = true;
-        scene.add(futureBlock);
-        createBuildingLabel('Cadangan)', 605, 18, 300, 'rgba(20, 83, 45, 0.85)', '#86efac');
+        solarBase2.position.set(605, 0.4, 300);
+        solarBase2.receiveShadow = true;
+        scene.add(solarBase2);
+
+        // Gedung Power House & Inverter PLTS 2
+        const plts2ControlBuilding = createPitchedBuilding(85, 13, 55, 0xf1f5f9, 0x1e40af, false, true);
+        plts2ControlBuilding.position.set(585, 0.8, 82);
+        scene.add(plts2ControlBuilding);
+
+        // Unit Kontainer BESS & Gardu Trafo PLTS 2
+        const bess2Unit = new THREE.Mesh(
+            new THREE.BoxGeometry(32, 11, 50),
+            new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.6, roughness: 0.3 })
+        );
+        bess2Unit.position.set(652, 6.3, 82);
+        bess2Unit.castShadow = true;
+        scene.add(bess2Unit);
+        createBuildingLabel('POWER HOUSE & BESS PLTS 2', 605, 26, 82, 'rgba(30, 58, 138, 0.95)', '#60a5fa');
+
+        // Array Panel Surya PLTS 2 (4 Kolom x 20 Baris = 80 Meja PV)
+        const pv2Cols = 4;
+        const pv2Rows = 20;
+        const solarPanels2Mesh = new THREE.InstancedMesh(pvGeo, pvMat, pv2Cols * pv2Rows);
+        solarPanels2Mesh.castShadow = true;
+        solarPanels2Mesh.position.set(605, 4.5, 340);
+        scene.add(solarPanels2Mesh);
+
+        const pv2Dummy = new THREE.Object3D();
+        let pv2Idx = 0;
+        for (let c = 0; c < pv2Cols; c++) {
+            for (let r = 0; r < pv2Rows; r++) {
+                pv2Dummy.position.set(-45 + c * 30, 0, -195 + r * 20.5);
+                pv2Dummy.updateMatrix();
+                solarPanels2Mesh.setMatrixAt(pv2Idx++, pv2Dummy.matrix);
+            }
+        }
+        solarPanels2Mesh.instanceMatrix.needsUpdate = true;
+        createBuildingLabel('ARRAY PANEL SURYA (PLTS 2)', 605, 22, 340, 'rgba(23, 37, 84, 0.9)', '#93c5fd');
 
         // =========================================================================
         // 7. INFRASTRUKTUR JALAN ASPAL, GREEN BUFFER & MAIN SECURITY GATE
